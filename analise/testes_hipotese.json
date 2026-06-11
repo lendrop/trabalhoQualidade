@@ -1,0 +1,51 @@
+{
+  "WMC": {
+    "S": -157,
+    "z": -5.061,
+    "p_valor": 0.0,
+    "tendencia": "decrescente",
+    "significativo": true
+  },
+  "DIT": {
+    "S": 58,
+    "z": 1.849,
+    "p_valor": 0.0644,
+    "tendencia": "crescente",
+    "significativo": false
+  },
+  "NOC": {
+    "S": -108,
+    "z": -3.472,
+    "p_valor": 0.0005,
+    "tendencia": "decrescente",
+    "significativo": true
+  },
+  "CBO": {
+    "S": 152,
+    "z": 4.899,
+    "p_valor": 0.0,
+    "tendencia": "crescente",
+    "significativo": true
+  },
+  "LCOM": {
+    "S": 67,
+    "z": 2.141,
+    "p_valor": 0.0322,
+    "tendencia": "crescente",
+    "significativo": true
+  },
+  "RFC": {
+    "S": -85,
+    "z": -2.725,
+    "p_valor": 0.0064,
+    "tendencia": "decrescente",
+    "significativo": true
+  },
+  "LOC": {
+    "S": -151,
+    "z": -4.867,
+    "p_valor": 0.0,
+    "tendencia": "decrescente",
+    "significativo": true
+  }
+}

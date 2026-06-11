@@ -1,0 +1,2301 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "6a2a10d88885343cfe37c1d9fa42ac5edda7cab5",
+	"url": "https://github.com/apache/commons-lang/commit/6a2a10d88885343cfe37c1d9fa42ac5edda7cab5",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f0f59d081102d3c6257ba49841ae082b4b3efd90",
+	"url": "https://github.com/apache/commons-lang/commit/f0f59d081102d3c6257ba49841ae082b4b3efd90",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f5b0757c43e1e1db457664fde301895226ad0780",
+	"url": "https://github.com/apache/commons-lang/commit/f5b0757c43e1e1db457664fde301895226ad0780",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "bcb1df09715447f007a113ba3b7b7ca7a9cf8bd9",
+	"url": "https://github.com/apache/commons-lang/commit/bcb1df09715447f007a113ba3b7b7ca7a9cf8bd9",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "c7439fcb1a44a01c8a495c0afd3f89ed080b3408",
+	"url": "https://github.com/apache/commons-lang/commit/c7439fcb1a44a01c8a495c0afd3f89ed080b3408",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "32719fb024f142a51051d5af69685a05259049a0",
+	"url": "https://github.com/apache/commons-lang/commit/32719fb024f142a51051d5af69685a05259049a0",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "5ccbfa55c11a68624eb44cc82037861fff13d793",
+	"url": "https://github.com/apache/commons-lang/commit/5ccbfa55c11a68624eb44cc82037861fff13d793",
+	"refactorings": [{
+	"type": "Change Method Access Modifier",
+	"description": "Change Method Access Modifier package to public in method public insecure() : RandomUtils from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 73,
+		"endLine": 89,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package insecure() : RandomUtils"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 73,
+		"endLine": 89,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with changed access modifier",
+		"codeElement": "public insecure() : RandomUtils"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "0d9bda8967905c657dafc0a051eb72e10c623c45",
+	"url": "https://github.com/apache/commons-lang/commit/0d9bda8967905c657dafc0a051eb72e10c623c45",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "956c795f2949dd3afdab93fa1ee6eb1ba84e8b6b",
+	"url": "https://github.com/apache/commons-lang/commit/956c795f2949dd3afdab93fa1ee6eb1ba84e8b6b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f3de6a4633976753c931fb008e7de704581a49fd",
+	"url": "https://github.com/apache/commons-lang/commit/f3de6a4633976753c931fb008e7de704581a49fd",
+	"refactorings": [{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextBoolean() : boolean from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 90,
+		"endLine": 98,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextBoolean() : boolean"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 97,
+		"endLine": 97,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 90,
+		"endLine": 100,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextBoolean() : boolean"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextBytes(count int) : byte[] from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 100,
+		"endLine": 109,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 110,
+		"endLine": 110,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 102,
+		"endLine": 113,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextDouble() : double from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 111,
+		"endLine": 120,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextDouble() : double"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 123,
+		"endLine": 123,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 115,
+		"endLine": 126,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextDouble() : double"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextDouble(startInclusive double, endExclusive double) : double from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 122,
+		"endLine": 133,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextDouble(startInclusive double, endExclusive double) : double"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 138,
+		"endLine": 138,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 128,
+		"endLine": 141,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextDouble(startInclusive double, endExclusive double) : double"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextFloat() : float from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 135,
+		"endLine": 144,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextFloat() : float"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 151,
+		"endLine": 151,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 143,
+		"endLine": 154,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextFloat() : float"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextFloat(startInclusive float, endExclusive float) : float from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 146,
+		"endLine": 157,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextFloat(startInclusive float, endExclusive float) : float"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 166,
+		"endLine": 166,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 156,
+		"endLine": 169,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextFloat(startInclusive float, endExclusive float) : float"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextInt() : int from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 159,
+		"endLine": 168,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextInt() : int"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 179,
+		"endLine": 179,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 171,
+		"endLine": 182,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextInt() : int"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextInt(startInclusive int, endExclusive int) : int from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 170,
+		"endLine": 181,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextInt(startInclusive int, endExclusive int) : int"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 194,
+		"endLine": 194,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 184,
+		"endLine": 197,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextInt(startInclusive int, endExclusive int) : int"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextLong() : long from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 183,
+		"endLine": 192,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextLong() : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 207,
+		"endLine": 207,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 199,
+		"endLine": 210,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextLong() : long"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method private nextLong(n long) : long from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 194,
+		"endLine": 202,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "private nextLong(n long) : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 219,
+		"endLine": 219,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 212,
+		"endLine": 222,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "private nextLong(n long) : long"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public nextLong(startInclusive long, endExclusive long) : long from class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 204,
+		"endLine": 215,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public nextLong(startInclusive long, endExclusive long) : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 234,
+		"endLine": 234,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 224,
+		"endLine": 237,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public nextLong(startInclusive long, endExclusive long) : long"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "69cb996265ba603e0be5b1c98097775f2467a6c2",
+	"url": "https://github.com/apache/commons-lang/commit/69cb996265ba603e0be5b1c98097775f2467a6c2",
+	"refactorings": [{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 100,
+		"endLine": 113,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 112,
+		"endLine": 112,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 100,
+		"endLine": 115,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, letters boolean, numbers boolean) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 115,
+		"endLine": 130,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, letters boolean, numbers boolean) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 131,
+		"endLine": 131,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 117,
+		"endLine": 134,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, letters boolean, numbers boolean) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, chars char...) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 132,
+		"endLine": 146,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, chars char...) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 149,
+		"endLine": 149,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 136,
+		"endLine": 152,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, chars char...) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, start int, end int, letters boolean, numbers boolean) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 148,
+		"endLine": 166,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 170,
+		"endLine": 170,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 154,
+		"endLine": 174,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 168,
+		"endLine": 190,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 196,
+		"endLine": 196,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 176,
+		"endLine": 200,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 192,
+		"endLine": 350,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 234,
+		"endLine": 234,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 202,
+		"endLine": 362,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public random(count int, chars String) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 352,
+		"endLine": 367,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, chars String) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 378,
+		"endLine": 378,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 364,
+		"endLine": 381,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public random(count int, chars String) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAlphabetic(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 369,
+		"endLine": 382,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAlphabetic(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 395,
+		"endLine": 395,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 383,
+		"endLine": 398,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAlphabetic(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 384,
+		"endLine": 398,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 413,
+		"endLine": 413,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 400,
+		"endLine": 416,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAlphanumeric(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 400,
+		"endLine": 413,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAlphanumeric(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 430,
+		"endLine": 430,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 418,
+		"endLine": 433,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAlphanumeric(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 415,
+		"endLine": 429,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 448,
+		"endLine": 448,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 435,
+		"endLine": 451,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAscii(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 431,
+		"endLine": 445,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAscii(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 466,
+		"endLine": 466,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 453,
+		"endLine": 469,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAscii(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 447,
+		"endLine": 462,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 485,
+		"endLine": 485,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 471,
+		"endLine": 488,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomGraph(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 464,
+		"endLine": 479,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomGraph(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 504,
+		"endLine": 504,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 490,
+		"endLine": 507,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomGraph(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 481,
+		"endLine": 495,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 522,
+		"endLine": 522,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 509,
+		"endLine": 525,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomNumeric(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 497,
+		"endLine": 510,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomNumeric(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 539,
+		"endLine": 539,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 527,
+		"endLine": 542,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomNumeric(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 512,
+		"endLine": 526,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 557,
+		"endLine": 557,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 544,
+		"endLine": 560,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomPrint(count int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 528,
+		"endLine": 543,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomPrint(count int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 576,
+		"endLine": 576,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 562,
+		"endLine": 579,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomPrint(count int) : String"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 545,
+		"endLine": 559,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 594,
+		"endLine": 594,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 581,
+		"endLine": 597,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b95c5d04839b2f6a46830e0a6c6c59786641da2f",
+	"url": "https://github.com/apache/commons-lang/commit/b95c5d04839b2f6a46830e0a6c6c59786641da2f",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "79777e86c0b0874998372288c5719d17c861803a",
+	"url": "https://github.com/apache/commons-lang/commit/79777e86c0b0874998372288c5719d17c861803a",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "6f59cfcfb6b3a74c4359ee8cd2da8110edb119c2",
+	"url": "https://github.com/apache/commons-lang/commit/6f59cfcfb6b3a74c4359ee8cd2da8110edb119c2",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "5ab53b7487518cb9129fc749a20624a68e8116c7",
+	"url": "https://github.com/apache/commons-lang/commit/5ab53b7487518cb9129fc749a20624a68e8116c7",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "56fd966e9a3aaa8ccf6dfbb3f5f4cbc9a1985e95",
+	"url": "https://github.com/apache/commons-lang/commit/56fd966e9a3aaa8ccf6dfbb3f5f4cbc9a1985e95",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "beaba48775a118747b41ead872d92140d003daf3",
+	"url": "https://github.com/apache/commons-lang/commit/beaba48775a118747b41ead872d92140d003daf3",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "7b382273d8a7b3cb3b1a418ebb1089b02ba3e0ec",
+	"url": "https://github.com/apache/commons-lang/commit/7b382273d8a7b3cb3b1a418ebb1089b02ba3e0ec",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "5aac1b2aa0e8905ca8210c094d2ecdd676079a4d",
+	"url": "https://github.com/apache/commons-lang/commit/5aac1b2aa0e8905ca8210c094d2ecdd676079a4d",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "1d2860cab7c6d95ab1e1eddd13d51056b0c3b20f",
+	"url": "https://github.com/apache/commons-lang/commit/1d2860cab7c6d95ab1e1eddd13d51056b0c3b20f",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "07dd0ca548790ff1431b8a0d24718948fa2a1f50",
+	"url": "https://github.com/apache/commons-lang/commit/07dd0ca548790ff1431b8a0d24718948fa2a1f50",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f92016c288410dd085ac4fdfab68375e7b18651b",
+	"url": "https://github.com/apache/commons-lang/commit/f92016c288410dd085ac4fdfab68375e7b18651b",
+	"refactorings": [{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Deprecated in method public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 234,
+		"endLine": 234,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 202,
+		"endLine": 362,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 202,
+		"endLine": 360,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char[], random Random) : String"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f6360cd2775d80901d0e54325d269bd5ee253850",
+	"url": "https://github.com/apache/commons-lang/commit/f6360cd2775d80901d0e54325d269bd5ee253850",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "a419277760f9bc99891f1379ae7e6ec7681c552b",
+	"url": "https://github.com/apache/commons-lang/commit/a419277760f9bc99891f1379ae7e6ec7681c552b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "cdd38067ffc6fe104edb86e3cc163c6b8aeb6739",
+	"url": "https://github.com/apache/commons-lang/commit/cdd38067ffc6fe104edb86e3cc163c6b8aeb6739",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f74704207ec6468ff933f5c22f5bde5e1415ac66",
+	"url": "https://github.com/apache/commons-lang/commit/f74704207ec6468ff933f5c22f5bde5e1415ac66",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "9fc0ce18c74f2dae99dbf04cdf701fd04dbc6985",
+	"url": "https://github.com/apache/commons-lang/commit/9fc0ce18c74f2dae99dbf04cdf701fd04dbc6985",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "50587e0e00b24807ac866768200b6a15a4d75ef6",
+	"url": "https://github.com/apache/commons-lang/commit/50587e0e00b24807ac866768200b6a15a4d75ef6",
+	"refactorings": [{
+	"type": "Rename Attribute",
+	"description": "Rename Attribute SECURE_RANDOM : ThreadLocal<SecureRandom> to SECURE_RANDOM_STRONG : ThreadLocal<SecureRandom> in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 65,
+		"endLine": 71,
+		"startColumn": 52,
+		"endColumn": 7,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "original attribute declaration",
+		"codeElement": "SECURE_RANDOM : ThreadLocal<SecureRandom>"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 65,
+		"endLine": 71,
+		"startColumn": 52,
+		"endColumn": 7,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "renamed attribute declaration",
+		"codeElement": "SECURE_RANDOM_STRONG : ThreadLocal<SecureRandom>"
+}]
+},
+{
+	"type": "Rename Attribute",
+	"description": "Rename Attribute SECURE : RandomUtils to SECURE_STRONG : RandomUtils in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 63,
+		"endLine": 63,
+		"startColumn": 32,
+		"endColumn": 73,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "original attribute declaration",
+		"codeElement": "SECURE : RandomUtils"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 63,
+		"endLine": 63,
+		"startColumn": 32,
+		"endColumn": 87,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "renamed attribute declaration",
+		"codeElement": "SECURE_STRONG : RandomUtils"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "17c32087ad475b043e373e56f2a489d79046334d",
+	"url": "https://github.com/apache/commons-lang/commit/17c32087ad475b043e373e56f2a489d79046334d",
+	"refactorings": [{
+	"type": "Rename Method",
+	"description": "Rename Method public secure() : RandomUtils renamed to public secureStrong() : RandomUtils in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 239,
+		"endLine": 252,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public secure() : RandomUtils"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 250,
+		"endLine": 263,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public secureStrong() : RandomUtils"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "7d2e069de8f493a4644a9cf8dc78b74512608d29",
+	"url": "https://github.com/apache/commons-lang/commit/7d2e069de8f493a4644a9cf8dc78b74512608d29",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "250addd743596599d2d2fd6bed8f04bdd648a3d5",
+	"url": "https://github.com/apache/commons-lang/commit/250addd743596599d2d2fd6bed8f04bdd648a3d5",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "ee2041464e60082a601d72be329bac57bc67328f",
+	"url": "https://github.com/apache/commons-lang/commit/ee2041464e60082a601d72be329bac57bc67328f",
+	"refactorings": [{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toByte(str String, defaultValue byte) : byte from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1368,
+		"endLine": 1368,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1368,
+		"endLine": 1370,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1345,
+		"endLine": 1345,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1345,
+		"endLine": 1347,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toByte(str String, defaultValue byte) : byte from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1368,
+		"endLine": 1368,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1368,
+		"endLine": 1370,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1345,
+		"endLine": 1345,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1345,
+		"endLine": 1347,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toDouble(str String, defaultValue double) : double from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1461,
+		"endLine": 1461,
+		"startColumn": 16,
+		"endColumn": 47,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1461,
+		"endLine": 1463,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1435,
+		"endLine": 1435,
+		"startColumn": 16,
+		"endColumn": 40,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1435,
+		"endLine": 1437,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toDouble(str String, defaultValue double) : double from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1461,
+		"endLine": 1461,
+		"startColumn": 16,
+		"endColumn": 47,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1461,
+		"endLine": 1463,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1435,
+		"endLine": 1435,
+		"startColumn": 16,
+		"endColumn": 40,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1435,
+		"endLine": 1437,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toFloat(str String, defaultValue float) : float from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1513,
+		"endLine": 1513,
+		"startColumn": 16,
+		"endColumn": 47,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1513,
+		"endLine": 1515,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1484,
+		"endLine": 1484,
+		"startColumn": 16,
+		"endColumn": 40,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1484,
+		"endLine": 1486,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toFloat(str String, defaultValue float) : float from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1513,
+		"endLine": 1513,
+		"startColumn": 16,
+		"endColumn": 47,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1513,
+		"endLine": 1515,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1484,
+		"endLine": 1484,
+		"startColumn": 16,
+		"endColumn": 40,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1484,
+		"endLine": 1486,
+		"startColumn": 9,
+		"endColumn": 8,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toInt(str String, defaultValue int) : int from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1562,
+		"endLine": 1562,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1562,
+		"endLine": 1564,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1530,
+		"endLine": 1530,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1530,
+		"endLine": 1532,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toInt(str String, defaultValue int) : int from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1562,
+		"endLine": 1562,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1562,
+		"endLine": 1564,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1530,
+		"endLine": 1530,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1530,
+		"endLine": 1532,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toLong(str String, defaultValue long) : long from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1611,
+		"endLine": 1611,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1611,
+		"endLine": 1613,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1576,
+		"endLine": 1576,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1576,
+		"endLine": 1578,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toLong(str String, defaultValue long) : long from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1611,
+		"endLine": 1611,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1611,
+		"endLine": 1613,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1576,
+		"endLine": 1576,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1576,
+		"endLine": 1578,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Change Variable Type",
+	"description": "Change Variable Type nfe : NumberFormatException to e : RuntimeException in method public toShort(str String, defaultValue short) : short from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1815,
+		"endLine": 1815,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1815,
+		"endLine": 1817,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1777,
+		"endLine": 1777,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "changed-type variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1777,
+		"endLine": 1779,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the variable with changed type",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Variable",
+	"description": "Rename Variable nfe : NumberFormatException to e : RuntimeException in method public toShort(str String, defaultValue short) : short from class org.apache.commons.lang3.math.NumberUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1815,
+		"endLine": 1815,
+		"startColumn": 18,
+		"endColumn": 49,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "nfe : NumberFormatException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1815,
+		"endLine": 1817,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1777,
+		"endLine": 1777,
+		"startColumn": 18,
+		"endColumn": 42,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "e : RuntimeException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/math/NumberUtils.java",
+		"startLine": 1777,
+		"endLine": 1779,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "dcba60a56927cc7f392528d0d093f0b0b3d9d486",
+	"url": "https://github.com/apache/commons-lang/commit/dcba60a56927cc7f392528d0d093f0b0b3d9d486",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b7a2586a314a2b1acfc5d72be2b7f44436910cc1",
+	"url": "https://github.com/apache/commons-lang/commit/b7a2586a314a2b1acfc5d72be2b7f44436910cc1",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "df4be6cd6e2a8bba13095a4415cfbc80abfbbe5b",
+	"url": "https://github.com/apache/commons-lang/commit/df4be6cd6e2a8bba13095a4415cfbc80abfbbe5b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "328f2aedfb8643c3e1e74b5aec9e3628c3cbf2e7",
+	"url": "https://github.com/apache/commons-lang/commit/328f2aedfb8643c3e1e74b5aec9e3628c3cbf2e7",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "666ad13656c690b310fc2c6487dd60b6ed72a5ed",
+	"url": "https://github.com/apache/commons-lang/commit/666ad13656c690b310fc2c6487dd60b6ed72a5ed",
+	"refactorings": [{
+	"type": "Extract Method",
+	"description": "Extract Method private toZoneId(calendar Calendar) : ZoneId extracted from public toLocalDateTime(calendar Calendar) : LocalDateTime in class org.apache.commons.lang3.time.CalendarUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 63,
+		"endLine": 72,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public toLocalDateTime(calendar Calendar) : LocalDateTime"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 71,
+		"endLine": 71,
+		"startColumn": 9,
+		"endColumn": 97,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 87,
+		"endLine": 89,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "private toZoneId(calendar Calendar) : ZoneId"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 88,
+		"endLine": 88,
+		"startColumn": 9,
+		"endColumn": 50,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 65,
+		"endLine": 74,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public toLocalDateTime(calendar Calendar) : LocalDateTime"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/CalendarUtils.java",
+		"startLine": 73,
+		"endLine": 73,
+		"startColumn": 62,
+		"endColumn": 80,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "toZoneId(calendar)"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "bfa3c06361fa7bfcf35f8b3136f48a46c2b2c241",
+	"url": "https://github.com/apache/commons-lang/commit/bfa3c06361fa7bfcf35f8b3136f48a46c2b2c241",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f19304299f419a556d33279e0fc35c1e863386a7",
+	"url": "https://github.com/apache/commons-lang/commit/f19304299f419a556d33279e0fc35c1e863386a7",
+	"refactorings": [{
+	"type": "Modify Method Annotation",
+	"description": "Modify Method Annotation @MethodSource(TIME_ZONE_GET_AVAILABLE_IDS) to @MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS) in method public testToLocalDateTime(id String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 97,
+		"endLine": 97,
+		"startColumn": 5,
+		"endColumn": 47,
+		"codeElementType": "ANNOTATION",
+		"description": "original annotation",
+		"codeElement": "@MethodSource(TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 96,
+		"endLine": 107,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testToLocalDateTime(id String) : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 95,
+		"endLine": 95,
+		"startColumn": 5,
+		"endColumn": 61,
+		"codeElementType": "ANNOTATION",
+		"description": "modified annotation",
+		"codeElement": "@MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 94,
+		"endLine": 105,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with modified annotation",
+		"codeElement": "public testToLocalDateTime(id String) : void"
+}]
+},
+{
+	"type": "Modify Method Annotation",
+	"description": "Modify Method Annotation @MethodSource(TIME_ZONE_GET_AVAILABLE_IDS) to @MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS) in method public testToOffsetDateTime(id String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 110,
+		"endLine": 110,
+		"startColumn": 5,
+		"endColumn": 47,
+		"codeElementType": "ANNOTATION",
+		"description": "original annotation",
+		"codeElement": "@MethodSource(TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 109,
+		"endLine": 120,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testToOffsetDateTime(id String) : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 108,
+		"endLine": 108,
+		"startColumn": 5,
+		"endColumn": 61,
+		"codeElementType": "ANNOTATION",
+		"description": "modified annotation",
+		"codeElement": "@MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 107,
+		"endLine": 118,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with modified annotation",
+		"codeElement": "public testToOffsetDateTime(id String) : void"
+}]
+},
+{
+	"type": "Modify Method Annotation",
+	"description": "Modify Method Annotation @MethodSource(TIME_ZONE_GET_AVAILABLE_IDS) to @MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS) in method public testToZonedDateTime(id String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 123,
+		"endLine": 123,
+		"startColumn": 5,
+		"endColumn": 47,
+		"codeElementType": "ANNOTATION",
+		"description": "original annotation",
+		"codeElement": "@MethodSource(TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 122,
+		"endLine": 133,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testToZonedDateTime(id String) : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 121,
+		"endLine": 121,
+		"startColumn": 5,
+		"endColumn": 61,
+		"codeElementType": "ANNOTATION",
+		"description": "modified annotation",
+		"codeElement": "@MethodSource(TimeZonesTest.TIME_ZONE_GET_AVAILABLE_IDS)"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 120,
+		"endLine": 131,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with modified annotation",
+		"codeElement": "public testToZonedDateTime(id String) : void"
+}]
+},
+{
+	"type": "Change Attribute Access Modifier",
+	"description": "Change Attribute Access Modifier private to package in attribute package TIME_ZONE_GET_AVAILABLE_IDS : String from class org.apache.commons.lang3.time.TimeZonesTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 38,
+		"endLine": 38,
+		"startColumn": 33,
+		"endColumn": 101,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "original attribute declaration",
+		"codeElement": "private TIME_ZONE_GET_AVAILABLE_IDS : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/TimeZonesTest.java",
+		"startLine": 31,
+		"endLine": 31,
+		"startColumn": 25,
+		"endColumn": 93,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "attribute declaration with changed access modifier",
+		"codeElement": "package TIME_ZONE_GET_AVAILABLE_IDS : String"
+}]
+},
+{
+	"type": "Move Attribute",
+	"description": "Move Attribute private TIME_ZONE_GET_AVAILABLE_IDS : String from class org.apache.commons.lang3.time.CalendarUtilsTest to package TIME_ZONE_GET_AVAILABLE_IDS : String from class org.apache.commons.lang3.time.TimeZonesTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 38,
+		"endLine": 38,
+		"startColumn": 33,
+		"endColumn": 101,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "original attribute declaration",
+		"codeElement": "private TIME_ZONE_GET_AVAILABLE_IDS : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/TimeZonesTest.java",
+		"startLine": 31,
+		"endLine": 31,
+		"startColumn": 25,
+		"endColumn": 93,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "moved attribute declaration",
+		"codeElement": "package TIME_ZONE_GET_AVAILABLE_IDS : String"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "c4164c4e16fff834a734558ebab7ae0f4467f958",
+	"url": "https://github.com/apache/commons-lang/commit/c4164c4e16fff834a734558ebab7ae0f4467f958",
+	"refactorings": [{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter id : String to timeZoneId : String in method public testToLocalDateTime(timeZoneId String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 96,
+		"endLine": 96,
+		"startColumn": 37,
+		"endColumn": 52,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "id : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 97,
+		"endLine": 97,
+		"startColumn": 9,
+		"endColumn": 60,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 96,
+		"endLine": 96,
+		"startColumn": 37,
+		"endColumn": 60,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "timeZoneId : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 97,
+		"endLine": 97,
+		"startColumn": 9,
+		"endColumn": 68,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter id : String to timeZoneId : String in method public testToOffsetDateTime(timeZoneId String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 109,
+		"endLine": 109,
+		"startColumn": 38,
+		"endColumn": 53,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "id : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 110,
+		"endLine": 110,
+		"startColumn": 9,
+		"endColumn": 60,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 109,
+		"endLine": 109,
+		"startColumn": 38,
+		"endColumn": 61,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "timeZoneId : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 110,
+		"endLine": 110,
+		"startColumn": 9,
+		"endColumn": 68,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter id : String to timeZoneId : String in method public testToZonedDateTime(timeZoneId String) : void from class org.apache.commons.lang3.time.CalendarUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 122,
+		"endLine": 122,
+		"startColumn": 37,
+		"endColumn": 52,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "id : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 123,
+		"endLine": 123,
+		"startColumn": 9,
+		"endColumn": 60,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 122,
+		"endLine": 122,
+		"startColumn": 37,
+		"endColumn": 60,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "timeZoneId : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/CalendarUtilsTest.java",
+		"startLine": 123,
+		"endLine": 123,
+		"startColumn": 9,
+		"endColumn": 68,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "5d3c269193614161daae75946b3f632c65a6d8a8",
+	"url": "https://github.com/apache/commons-lang/commit/5d3c269193614161daae75946b3f632c65a6d8a8",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "968d033c4fda42da0eee8154af782f33637379cf",
+	"url": "https://github.com/apache/commons-lang/commit/968d033c4fda42da0eee8154af782f33637379cf",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f3b9aca3acaee99524daca774fa1ac42d0f7fd4e",
+	"url": "https://github.com/apache/commons-lang/commit/f3b9aca3acaee99524daca774fa1ac42d0f7fd4e",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3be74c40e0f3cfd4e5752a45f32d112f3ca9ad36",
+	"url": "https://github.com/apache/commons-lang/commit/3be74c40e0f3cfd4e5752a45f32d112f3ca9ad36",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "d2eff05cd0e8e50be033240b377a46f1293e3ccc",
+	"url": "https://github.com/apache/commons-lang/commit/d2eff05cd0e8e50be033240b377a46f1293e3ccc",
+	"refactorings": [{
+	"type": "Remove Thrown Exception Type",
+	"description": "Remove Thrown Exception Type UnsupportedEncodingException in method public toString(bytes byte[], charsetName String) : String from class org.apache.commons.lang3.StringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/StringUtils.java",
+		"startLine": 9042,
+		"endLine": 9042,
+		"startColumn": 88,
+		"endColumn": 116,
+		"codeElementType": "TYPE",
+		"description": "removed thrown exception type",
+		"codeElement": "UnsupportedEncodingException"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/StringUtils.java",
+		"startLine": 9026,
+		"endLine": 9044,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public toString(bytes byte[], charsetName String) : String"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/StringUtils.java",
+		"startLine": 9026,
+		"endLine": 9042,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed thrown exception type",
+		"codeElement": "public toString(bytes byte[], charsetName String) : String"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b64f71df6dabe0bc144715fabc82c311cf9eb8f0",
+	"url": "https://github.com/apache/commons-lang/commit/b64f71df6dabe0bc144715fabc82c311cf9eb8f0",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "29ccc7665f3bc5d84155a3092ab2209a053324e6",
+	"url": "https://github.com/apache/commons-lang/commit/29ccc7665f3bc5d84155a3092ab2209a053324e6",
+	"refactorings": []
+}]
+}

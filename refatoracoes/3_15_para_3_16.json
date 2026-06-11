@@ -1,0 +1,5028 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "845ba4a77a1ef2be9af26efc8a639a6368380f9a",
+	"url": "https://github.com/apache/commons-lang/commit/845ba4a77a1ef2be9af26efc8a639a6368380f9a",
+	"refactorings": [{
+	"type": "Change Method Access Modifier",
+	"description": "Change Method Access Modifier private to package in method package random() : SecureRandom from class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 65,
+		"endLine": 67,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "private random() : SecureRandom"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 65,
+		"endLine": 67,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with changed access modifier",
+		"codeElement": "package random() : SecureRandom"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "094b6235e5b31a29b45ef3fc1914affd385d342a",
+	"url": "https://github.com/apache/commons-lang/commit/094b6235e5b31a29b45ef3fc1914affd385d342a",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "7914b958b85eb6dde9b04785f854385e4b3d8078",
+	"url": "https://github.com/apache/commons-lang/commit/7914b958b85eb6dde9b04785f854385e4b3d8078",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "59a679310a39331c4c54e8858408f5213f70dbc2",
+	"url": "https://github.com/apache/commons-lang/commit/59a679310a39331c4c54e8858408f5213f70dbc2",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "88ff12327f4d20c589ea5502cc12647b1442b07c",
+	"url": "https://github.com/apache/commons-lang/commit/88ff12327f4d20c589ea5502cc12647b1442b07c",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "660b71569ee80d45b41ec7eefd8d820e4f716d2a",
+	"url": "https://github.com/apache/commons-lang/commit/660b71569ee80d45b41ec7eefd8d820e4f716d2a",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "63d9aa48f3646e6b5a366291747a73f7ad49636a",
+	"url": "https://github.com/apache/commons-lang/commit/63d9aa48f3646e6b5a366291747a73f7ad49636a",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "2875a65756da4c72e8d188555b9639857e73684a",
+	"url": "https://github.com/apache/commons-lang/commit/2875a65756da4c72e8d188555b9639857e73684a",
+	"refactorings": [{
+	"type": "Extract Method",
+	"description": "Extract Method private set(watch StopWatch, nanos long) : StopWatch extracted from private createMockStopWatch(nanos long) : StopWatch in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 53,
+		"endLine": 83,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "private createMockStopWatch(nanos long) : StopWatch"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 76,
+		"endLine": 76,
+		"startColumn": 13,
+		"endColumn": 57,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 77,
+		"endLine": 77,
+		"startColumn": 13,
+		"endColumn": 88,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 78,
+		"endLine": 78,
+		"startColumn": 13,
+		"endColumn": 79,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 80,
+		"endLine": 80,
+		"startColumn": 13,
+		"endColumn": 25,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 82,
+		"endLine": 82,
+		"startColumn": 9,
+		"endColumn": 22,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 75,
+		"endLine": 81,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "TRY_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 79,
+		"endLine": 81,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 78,
+		"endLine": 87,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "private set(watch StopWatch, nanos long) : StopWatch"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 80,
+		"endLine": 80,
+		"startColumn": 13,
+		"endColumn": 57,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 81,
+		"endLine": 81,
+		"startColumn": 13,
+		"endColumn": 88,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 82,
+		"endLine": 82,
+		"startColumn": 13,
+		"endColumn": 79,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 84,
+		"endLine": 84,
+		"startColumn": 13,
+		"endColumn": 25,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 86,
+		"endLine": 86,
+		"startColumn": 9,
+		"endColumn": 22,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 79,
+		"endLine": 85,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "TRY_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 83,
+		"endLine": 85,
+		"startColumn": 11,
+		"endColumn": 10,
+		"codeElementType": "CATCH_CLAUSE",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 53,
+		"endLine": 76,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "private createMockStopWatch(nanos long) : StopWatch"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 75,
+		"endLine": 75,
+		"startColumn": 16,
+		"endColumn": 33,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "set(watch,nanos)"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public getSplitTime() : long from class org.apache.commons.lang3.time.StopWatch",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 325,
+		"endLine": 339,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public getSplitTime() : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 355,
+		"endLine": 355,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 342,
+		"endLine": 358,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public getSplitTime() : long"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "f1aed3eacb500f581f0c10074bdb7faaacfa4a49",
+	"url": "https://github.com/apache/commons-lang/commit/f1aed3eacb500f581f0c10074bdb7faaacfa4a49",
+	"refactorings": [{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public getStartTime() : long from class org.apache.commons.lang3.time.StopWatch",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 360,
+		"endLine": 373,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public getStartTime() : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 380,
+		"endLine": 380,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 372,
+		"endLine": 387,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public getStartTime() : long"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3ebd20002ef35b690ee0314bac254013df3f85c5",
+	"url": "https://github.com/apache/commons-lang/commit/3ebd20002ef35b690ee0314bac254013df3f85c5",
+	"refactorings": [{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public getStopTime() : long from class org.apache.commons.lang3.time.StopWatch",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 389,
+		"endLine": 402,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public getStopTime() : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 408,
+		"endLine": 408,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 400,
+		"endLine": 415,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public getStopTime() : long"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "263026823515618b42f9549b491e57065cb69c58",
+	"url": "https://github.com/apache/commons-lang/commit/263026823515618b42f9549b491e57065cb69c58",
+	"refactorings": [{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchGetWithTimeUnit() : void renamed to public testGetWithTimeUnit() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 285,
+		"endLine": 299,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchGetWithTimeUnit() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 257,
+		"endLine": 271,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testGetWithTimeUnit() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchSimple() : void renamed to public testSimple() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 301,
+		"endLine": 313,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchSimple() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 299,
+		"endLine": 313,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testSimple() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchSimpleGet() : void renamed to public testGetTime() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 315,
+		"endLine": 324,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchSimpleGet() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 247,
+		"endLine": 255,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testGetTime() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchSplit() : void renamed to public testSplit() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 326,
+		"endLine": 346,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchSplit() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 315,
+		"endLine": 337,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testSplit() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchStatic() : void renamed to public testStatic() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 348,
+		"endLine": 352,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchStatic() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 339,
+		"endLine": 343,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testStatic() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testStopWatchSuspend() : void renamed to public testSuspend() : void in class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 354,
+		"endLine": 382,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testStopWatchSuspend() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 370,
+		"endLine": 409,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testSuspend() : void"
+}]
+},
+{
+	"type": "Inline Variable",
+	"description": "Inline Variable splitStr : String in method public testStopWatchSplit() : void from class org.apache.commons.lang3.time.StopWatchTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 334,
+		"endLine": 334,
+		"startColumn": 22,
+		"endColumn": 54,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "inlined variable declaration",
+		"codeElement": "splitStr : String"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 343,
+		"endLine": 343,
+		"startColumn": 9,
+		"endColumn": 94,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "statement with the name of the inlined variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/StopWatchTest.java",
+		"startLine": 324,
+		"endLine": 324,
+		"startColumn": 9,
+		"endColumn": 107,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "statement with the initializer of the inlined variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @Deprecated in method public getTime() : long from class org.apache.commons.lang3.time.StopWatch",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 417,
+		"endLine": 428,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public getTime() : long"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 441,
+		"endLine": 441,
+		"startColumn": 5,
+		"endColumn": 16,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/time/StopWatch.java",
+		"startLine": 431,
+		"endLine": 444,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public getTime() : long"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "e32896f89e9798f6e224433488eac7ead6d169cd",
+	"url": "https://github.com/apache/commons-lang/commit/e32896f89e9798f6e224433488eac7ead6d169cd",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "892c9703496079e0b65eccea0252cf52a44c4512",
+	"url": "https://github.com/apache/commons-lang/commit/892c9703496079e0b65eccea0252cf52a44c4512",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "00e530042f481d1000be27584cf05be939a42bb0",
+	"url": "https://github.com/apache/commons-lang/commit/00e530042f481d1000be27584cf05be939a42bb0",
+	"refactorings": [{
+	"type": "Rename Method",
+	"description": "Rename Method public testExceptions() : void renamed to public testExceptionsRandom() : void in class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 95,
+		"endLine": 114,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testExceptions() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 95,
+		"endLine": 109,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testExceptionsRandom() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testLANG_1152() : void renamed to public testLang1152() : void in class org.apache.commons.lang3.time.FastDateFormatTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 247,
+		"endLine": 257,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG_1152() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 250,
+		"endLine": 260,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testLang1152() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testLANG_1267() : void renamed to public testLang1267() : void in class org.apache.commons.lang3.time.FastDateFormatTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 258,
+		"endLine": 261,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG_1267() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 261,
+		"endLine": 264,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testLang1267() : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testLANG_954() : void renamed to public testLang954() : void in class org.apache.commons.lang3.time.FastDateFormatTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 263,
+		"endLine": 270,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG_954() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java",
+		"startLine": 280,
+		"endLine": 287,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testLang954() : void"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3ebaac5c02a209dfc28f4a50700153da20a61265",
+	"url": "https://github.com/apache/commons-lang/commit/3ebaac5c02a209dfc28f4a50700153da20a61265",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "effb8c7d3c333ddfcbeb8c467d673bff866c9957",
+	"url": "https://github.com/apache/commons-lang/commit/effb8c7d3c333ddfcbeb8c467d673bff866c9957",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "e79f81f746db910d231733dbdee03728547aed0f",
+	"url": "https://github.com/apache/commons-lang/commit/e79f81f746db910d231733dbdee03728547aed0f",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "0f4dee8451df2ec68a1f201a859f3955a7abd504",
+	"url": "https://github.com/apache/commons-lang/commit/0f4dee8451df2ec68a1f201a859f3955a7abd504",
+	"refactorings": [{
+	"type": "Extract Variable",
+	"description": "Extract Variable separator : char in method private parseLocale(str String) : Locale from class org.apache.commons.lang3.LocaleUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 263,
+		"endLine": 265,
+		"startColumn": 9,
+		"endColumn": 51,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement with the initializer of the extracted variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 267,
+		"endLine": 267,
+		"startColumn": 20,
+		"endColumn": 81,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted variable declaration",
+		"codeElement": "separator : char"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 268,
+		"endLine": 268,
+		"startColumn": 9,
+		"endColumn": 75,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement with the name of the extracted variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Extract Variable",
+	"description": "Extract Variable limit : int in method private parseLocale(str String) : Locale from class org.apache.commons.lang3.LocaleUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 273,
+		"endLine": 281,
+		"startColumn": 16,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "statement with the initializer of the extracted variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 266,
+		"endLine": 266,
+		"startColumn": 19,
+		"endColumn": 28,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted variable declaration",
+		"codeElement": "limit : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/LocaleUtils.java",
+		"startLine": 275,
+		"endLine": 283,
+		"startColumn": 16,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "statement with the name of the extracted variable",
+		"codeElement": null
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b7c24e7820a3d2ce7bcb7a0e4a950baaa8fe85e7",
+	"url": "https://github.com/apache/commons-lang/commit/b7c24e7820a3d2ce7bcb7a0e4a950baaa8fe85e7",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "32c93eb7283f3d1285b5a2fd74e94c03689b6ee8",
+	"url": "https://github.com/apache/commons-lang/commit/32c93eb7283f3d1285b5a2fd74e94c03689b6ee8",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "13316cfcbd676bac9915a86ea59bb35ff9f9c571",
+	"url": "https://github.com/apache/commons-lang/commit/13316cfcbd676bac9915a86ea59bb35ff9f9c571",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "31e2d43859ea4b3243ff6076c495457375130452",
+	"url": "https://github.com/apache/commons-lang/commit/31e2d43859ea4b3243ff6076c495457375130452",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b7be19dc9f26c86fba870a9d9dcb1391c51b053b",
+	"url": "https://github.com/apache/commons-lang/commit/b7be19dc9f26c86fba870a9d9dcb1391c51b053b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "ce19ec720b68ea2e7cb9cdb8a1f8a2524b301d7a",
+	"url": "https://github.com/apache/commons-lang/commit/ce19ec720b68ea2e7cb9cdb8a1f8a2524b301d7a",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "118652d768eb3bb92717dc1520e2cd272f7e068e",
+	"url": "https://github.com/apache/commons-lang/commit/118652d768eb3bb92717dc1520e2cd272f7e068e",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "a4f38e95eee8bfa6fd79b11bea289ca7c8c2a325",
+	"url": "https://github.com/apache/commons-lang/commit/a4f38e95eee8bfa6fd79b11bea289ca7c8c2a325",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3609f5b7b97458bbf17ae7daa4d190e2499fd6c0",
+	"url": "https://github.com/apache/commons-lang/commit/3609f5b7b97458bbf17ae7daa4d190e2499fd6c0",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "ce690a37879b2d82387d1d770f2001f838ab97e6",
+	"url": "https://github.com/apache/commons-lang/commit/ce690a37879b2d82387d1d770f2001f838ab97e6",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "64c73d02e0b3815a0c0cc9212124697584d454b9",
+	"url": "https://github.com/apache/commons-lang/commit/64c73d02e0b3815a0c0cc9212124697584d454b9",
+	"refactorings": [{
+	"type": "Inline Variable",
+	"description": "Inline Variable valueStr : String in method public getFormattedExceptionMessage(baseMessage String) : String from class org.apache.commons.lang3.exception.DefaultExceptionContext",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java",
+		"startLine": 118,
+		"endLine": 118,
+		"startColumn": 24,
+		"endColumn": 32,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "inlined variable declaration",
+		"codeElement": "valueStr : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java",
+		"startLine": 124,
+		"endLine": 124,
+		"startColumn": 17,
+		"endColumn": 41,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "statement with the name of the inlined variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java",
+		"startLine": 119,
+		"endLine": 119,
+		"startColumn": 21,
+		"endColumn": 60,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "statement with the initializer of the inlined variable",
+		"codeElement": null
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "15503e82ec95d29db904b42d0070d4f634003204",
+	"url": "https://github.com/apache/commons-lang/commit/15503e82ec95d29db904b42d0070d4f634003204",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "752496200f029ecb3ca88cb95a943ccb65f48db5",
+	"url": "https://github.com/apache/commons-lang/commit/752496200f029ecb3ca88cb95a943ccb65f48db5",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "12c71a019faf874e22be3890b5687d757864755f",
+	"url": "https://github.com/apache/commons-lang/commit/12c71a019faf874e22be3890b5687d757864755f",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "c95ee37dffd44b01d2b816e0d943013bc7bd866c",
+	"url": "https://github.com/apache/commons-lang/commit/c95ee37dffd44b01d2b816e0d943013bc7bd866c",
+	"refactorings": [{
+	"type": "Rename Method",
+	"description": "Rename Method public testRandomStringUtils() : void renamed to public testRandomApis(rsu RandomStringUtils) : void in class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 407,
+		"endLine": 503,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtils() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 454,
+		"endLine": 548,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testRandomApis(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Rename Method",
+	"description": "Rename Method public testRandomStringUtilsHomog() : void renamed to public testHomogeneity(rsu RandomStringUtils) : void in class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 505,
+		"endLine": 541,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtilsHomog() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 182,
+		"endLine": 221,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "renamed method declaration",
+		"codeElement": "public testHomogeneity(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testLANG807(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 168,
+		"endLine": 174,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG807() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 285,
+		"endLine": 285,
+		"startColumn": 29,
+		"endColumn": 56,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 283,
+		"endLine": 290,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testLANG807(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testLANG807(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 168,
+		"endLine": 174,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG807() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 283,
+		"endLine": 283,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 283,
+		"endLine": 290,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testLANG807(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testLANG807(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 168,
+		"endLine": 174,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG807() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 284,
+		"endLine": 284,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 283,
+		"endLine": 290,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testLANG807(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testLANG807() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 168,
+		"endLine": 168,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 168,
+		"endLine": 174,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testLANG807() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 283,
+		"endLine": 290,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testLANG807(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomAscii(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 266,
+		"endLine": 285,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAscii() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 557,
+		"endLine": 557,
+		"startColumn": 33,
+		"endColumn": 60,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 550,
+		"endLine": 572,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomAscii(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomAscii(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 266,
+		"endLine": 285,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAscii() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 555,
+		"endLine": 555,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 550,
+		"endLine": 572,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomAscii(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomAscii(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 266,
+		"endLine": 285,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAscii() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 556,
+		"endLine": 556,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 550,
+		"endLine": 572,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomAscii(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomAscii() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 269,
+		"endLine": 269,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 266,
+		"endLine": 285,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAscii() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 550,
+		"endLine": 572,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomAscii(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomAsciiRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 287,
+		"endLine": 310,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAsciiRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 576,
+		"endLine": 576,
+		"startColumn": 38,
+		"endColumn": 65,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 574,
+		"endLine": 598,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomAsciiRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomAsciiRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 287,
+		"endLine": 310,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAsciiRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 574,
+		"endLine": 574,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 574,
+		"endLine": 598,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomAsciiRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomAsciiRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 287,
+		"endLine": 310,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAsciiRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 575,
+		"endLine": 575,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 574,
+		"endLine": 598,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomAsciiRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomAsciiRange() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 287,
+		"endLine": 287,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 287,
+		"endLine": 310,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomAsciiRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 574,
+		"endLine": 598,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomAsciiRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomGraphRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 312,
+		"endLine": 335,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomGraphRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 602,
+		"endLine": 602,
+		"startColumn": 38,
+		"endColumn": 65,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 600,
+		"endLine": 624,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomGraphRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomGraphRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 312,
+		"endLine": 335,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomGraphRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 600,
+		"endLine": 600,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 600,
+		"endLine": 624,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomGraphRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomGraphRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 312,
+		"endLine": 335,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomGraphRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 601,
+		"endLine": 601,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 600,
+		"endLine": 624,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomGraphRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomGraphRange() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 312,
+		"endLine": 312,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 312,
+		"endLine": 335,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomGraphRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 600,
+		"endLine": 624,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomGraphRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomNumeric(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 337,
+		"endLine": 355,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumeric() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 633,
+		"endLine": 633,
+		"startColumn": 35,
+		"endColumn": 62,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 626,
+		"endLine": 647,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomNumeric(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomNumeric(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 337,
+		"endLine": 355,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumeric() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 631,
+		"endLine": 631,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 626,
+		"endLine": 647,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomNumeric(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomNumeric(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 337,
+		"endLine": 355,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumeric() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 632,
+		"endLine": 632,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 626,
+		"endLine": 647,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomNumeric(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomNumeric() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 340,
+		"endLine": 340,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 337,
+		"endLine": 355,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumeric() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 626,
+		"endLine": 647,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomNumeric(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomNumericRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 357,
+		"endLine": 380,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumericRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 651,
+		"endLine": 651,
+		"startColumn": 40,
+		"endColumn": 67,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 649,
+		"endLine": 673,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomNumericRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomNumericRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 357,
+		"endLine": 380,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumericRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 649,
+		"endLine": 649,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 649,
+		"endLine": 673,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomNumericRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomNumericRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 357,
+		"endLine": 380,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumericRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 650,
+		"endLine": 650,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 649,
+		"endLine": 673,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomNumericRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomNumericRange() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 357,
+		"endLine": 357,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 357,
+		"endLine": 380,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomNumericRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 649,
+		"endLine": 673,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomNumericRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomPrintRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 382,
+		"endLine": 405,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomPrintRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 685,
+		"endLine": 685,
+		"startColumn": 38,
+		"endColumn": 65,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 683,
+		"endLine": 707,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomPrintRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomPrintRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 382,
+		"endLine": 405,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomPrintRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 683,
+		"endLine": 683,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 683,
+		"endLine": 707,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomPrintRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomPrintRange(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 382,
+		"endLine": 405,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomPrintRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 684,
+		"endLine": 684,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 683,
+		"endLine": 707,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomPrintRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomPrintRange() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 382,
+		"endLine": 382,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 382,
+		"endLine": 405,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomPrintRange() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 683,
+		"endLine": 707,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomPrintRange(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomApis(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 407,
+		"endLine": 503,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtils() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 461,
+		"endLine": 461,
+		"startColumn": 32,
+		"endColumn": 59,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 454,
+		"endLine": 548,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomApis(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomApis(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 407,
+		"endLine": 503,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtils() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 459,
+		"endLine": 459,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 454,
+		"endLine": 548,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomApis(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomApis(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 407,
+		"endLine": 503,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtils() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 460,
+		"endLine": 460,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 454,
+		"endLine": 548,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomApis(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomStringUtils() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 410,
+		"endLine": 410,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 407,
+		"endLine": 503,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtils() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 454,
+		"endLine": 548,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomApis(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testHomogeneity(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 505,
+		"endLine": 541,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtilsHomog() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 190,
+		"endLine": 190,
+		"startColumn": 33,
+		"endColumn": 60,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 182,
+		"endLine": 221,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testHomogeneity(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testHomogeneity(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 505,
+		"endLine": 541,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtilsHomog() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 188,
+		"endLine": 188,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 182,
+		"endLine": 221,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testHomogeneity(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testHomogeneity(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 505,
+		"endLine": 541,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtilsHomog() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 189,
+		"endLine": 189,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 182,
+		"endLine": 221,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testHomogeneity(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method public testRandomStringUtilsHomog() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 509,
+		"endLine": 509,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 505,
+		"endLine": 541,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "public testRandomStringUtilsHomog() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 182,
+		"endLine": 221,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testHomogeneity(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Parameter",
+	"description": "Add Parameter rsu : RandomStringUtils in method public testRandomWithChars(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 543,
+		"endLine": 565,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package testRandomWithChars() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 716,
+		"endLine": 716,
+		"startColumn": 37,
+		"endColumn": 64,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "added parameter",
+		"codeElement": "rsu : RandomStringUtils"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 709,
+		"endLine": 734,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added parameter",
+		"codeElement": "public testRandomWithChars(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @ParameterizedTest in method public testRandomWithChars(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 543,
+		"endLine": 565,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package testRandomWithChars() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 714,
+		"endLine": 714,
+		"startColumn": 5,
+		"endColumn": 23,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@ParameterizedTest"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 709,
+		"endLine": 734,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomWithChars(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Add Method Annotation",
+	"description": "Add Method Annotation @MethodSource(\"randomProvider\") in method public testRandomWithChars(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 543,
+		"endLine": 565,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package testRandomWithChars() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 715,
+		"endLine": 715,
+		"startColumn": 5,
+		"endColumn": 36,
+		"codeElementType": "ANNOTATION",
+		"description": "added annotation",
+		"codeElement": "@MethodSource(\"randomProvider\")"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 709,
+		"endLine": 734,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with added annotation",
+		"codeElement": "public testRandomWithChars(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Remove Method Annotation",
+	"description": "Remove Method Annotation @Test in method package testRandomWithChars() : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 546,
+		"endLine": 546,
+		"startColumn": 5,
+		"endColumn": 10,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Test"
+}, {
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 543,
+		"endLine": 565,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package testRandomWithChars() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 709,
+		"endLine": 734,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with removed annotation",
+		"codeElement": "public testRandomWithChars(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Change Method Access Modifier",
+	"description": "Change Method Access Modifier package to public in method public testRandomWithChars(rsu RandomStringUtils) : void from class org.apache.commons.lang3.RandomStringUtilsTest",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 543,
+		"endLine": 565,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package testRandomWithChars() : void"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java",
+		"startLine": 709,
+		"endLine": 734,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with changed access modifier",
+		"codeElement": "public testRandomWithChars(rsu RandomStringUtils) : void"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int) : String extracted from public random(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 77,
+		"endLine": 89,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 88,
+		"endLine": 88,
+		"startColumn": 9,
+		"endColumn": 44,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 597,
+		"endLine": 611,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 610,
+		"endLine": 610,
+		"startColumn": 9,
+		"endColumn": 44,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 100,
+		"endLine": 113,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 112,
+		"endLine": 112,
+		"startColumn": 16,
+		"endColumn": 36,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, letters boolean, numbers boolean) : String extracted from public random(count int, letters boolean, numbers boolean) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 91,
+		"endLine": 108,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 107,
+		"endLine": 107,
+		"startColumn": 9,
+		"endColumn": 54,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 613,
+		"endLine": 629,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 628,
+		"endLine": 628,
+		"startColumn": 9,
+		"endColumn": 54,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 115,
+		"endLine": 130,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 129,
+		"endLine": 129,
+		"startColumn": 16,
+		"endColumn": 54,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,letters,numbers)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, chars char...) : String extracted from public random(count int, chars char...) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 110,
+		"endLine": 127,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 124,
+		"endLine": 124,
+		"startColumn": 13,
+		"endColumn": 70,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 126,
+		"endLine": 126,
+		"startColumn": 9,
+		"endColumn": 78,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 123,
+		"endLine": 125,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 123,
+		"endLine": 125,
+		"startColumn": 28,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 631,
+		"endLine": 649,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 646,
+		"endLine": 646,
+		"startColumn": 13,
+		"endColumn": 70,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 648,
+		"endLine": 648,
+		"startColumn": 9,
+		"endColumn": 78,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 645,
+		"endLine": 647,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 645,
+		"endLine": 647,
+		"startColumn": 28,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 132,
+		"endLine": 146,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 145,
+		"endLine": 145,
+		"startColumn": 16,
+		"endColumn": 43,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,chars)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, start int, end int, letters boolean, numbers boolean) : String extracted from public random(count int, start int, end int, letters boolean, numbers boolean) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 129,
+		"endLine": 148,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 147,
+		"endLine": 147,
+		"startColumn": 9,
+		"endColumn": 76,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 651,
+		"endLine": 669,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, start int, end int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 668,
+		"endLine": 668,
+		"startColumn": 9,
+		"endColumn": 76,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 148,
+		"endLine": 166,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 165,
+		"endLine": 165,
+		"startColumn": 16,
+		"endColumn": 66,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,start,end,letters,numbers)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String extracted from public random(count int, start int, end int, letters boolean, numbers boolean) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 129,
+		"endLine": 148,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 147,
+		"endLine": 147,
+		"startColumn": 9,
+		"endColumn": 76,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 671,
+		"endLine": 693,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 692,
+		"endLine": 692,
+		"startColumn": 9,
+		"endColumn": 77,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 148,
+		"endLine": 166,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 165,
+		"endLine": 165,
+		"startColumn": 16,
+		"endColumn": 66,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,start,end,letters,numbers)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String extracted from public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 150,
+		"endLine": 175,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 174,
+		"endLine": 174,
+		"startColumn": 9,
+		"endColumn": 77,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 671,
+		"endLine": 693,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 692,
+		"endLine": 692,
+		"startColumn": 9,
+		"endColumn": 77,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 168,
+		"endLine": 190,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, start int, end int, letters boolean, numbers boolean, chars char...) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 189,
+		"endLine": 189,
+		"startColumn": 16,
+		"endColumn": 73,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,start,end,letters,numbers,chars)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public next(count int, chars String) : String extracted from public random(count int, chars String) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 341,
+		"endLine": 360,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public random(count int, chars String) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 357,
+		"endLine": 357,
+		"startColumn": 13,
+		"endColumn": 70,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 359,
+		"endLine": 359,
+		"startColumn": 9,
+		"endColumn": 51,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 356,
+		"endLine": 358,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 356,
+		"endLine": 358,
+		"startColumn": 28,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 695,
+		"endLine": 714,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public next(count int, chars String) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 711,
+		"endLine": 711,
+		"startColumn": 13,
+		"endColumn": 70,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 713,
+		"endLine": 713,
+		"startColumn": 9,
+		"endColumn": 51,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 710,
+		"endLine": 712,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 710,
+		"endLine": 712,
+		"startColumn": 28,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 352,
+		"endLine": 367,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public random(count int, chars String) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 366,
+		"endLine": 366,
+		"startColumn": 16,
+		"endColumn": 43,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().next(count,chars)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAlphabetic(count int) : String extracted from public randomAlphabetic(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 362,
+		"endLine": 375,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAlphabetic(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 374,
+		"endLine": 374,
+		"startColumn": 9,
+		"endColumn": 43,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 716,
+		"endLine": 729,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAlphabetic(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 728,
+		"endLine": 728,
+		"startColumn": 9,
+		"endColumn": 43,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 369,
+		"endLine": 382,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAlphabetic(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 381,
+		"endLine": 381,
+		"startColumn": 16,
+		"endColumn": 46,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAlphabetic(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 377,
+		"endLine": 390,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 389,
+		"endLine": 389,
+		"startColumn": 9,
+		"endColumn": 94,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 731,
+		"endLine": 745,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 744,
+		"endLine": 744,
+		"startColumn": 9,
+		"endColumn": 98,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 384,
+		"endLine": 398,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAlphabetic(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 397,
+		"endLine": 397,
+		"startColumn": 16,
+		"endColumn": 79,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAlphabetic(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAlphanumeric(count int) : String extracted from public randomAlphanumeric(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 392,
+		"endLine": 405,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAlphanumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 404,
+		"endLine": 404,
+		"startColumn": 9,
+		"endColumn": 42,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 747,
+		"endLine": 760,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAlphanumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 759,
+		"endLine": 759,
+		"startColumn": 9,
+		"endColumn": 42,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 400,
+		"endLine": 413,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAlphanumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 412,
+		"endLine": 412,
+		"startColumn": 16,
+		"endColumn": 48,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAlphanumeric(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 407,
+		"endLine": 421,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 420,
+		"endLine": 420,
+		"startColumn": 9,
+		"endColumn": 96,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 762,
+		"endLine": 776,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 775,
+		"endLine": 775,
+		"startColumn": 9,
+		"endColumn": 100,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 415,
+		"endLine": 429,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAlphanumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 428,
+		"endLine": 428,
+		"startColumn": 16,
+		"endColumn": 81,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAlphanumeric(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAscii(count int) : String extracted from public randomAscii(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 423,
+		"endLine": 436,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAscii(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 435,
+		"endLine": 435,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 778,
+		"endLine": 792,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAscii(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 791,
+		"endLine": 791,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 431,
+		"endLine": 445,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAscii(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 444,
+		"endLine": 444,
+		"startColumn": 16,
+		"endColumn": 41,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAscii(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextAscii(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 438,
+		"endLine": 452,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 451,
+		"endLine": 451,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 794,
+		"endLine": 809,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextAscii(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 808,
+		"endLine": 808,
+		"startColumn": 9,
+		"endColumn": 93,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 447,
+		"endLine": 462,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomAscii(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 461,
+		"endLine": 461,
+		"startColumn": 16,
+		"endColumn": 74,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextAscii(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextGraph(count int) : String extracted from public randomGraph(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 454,
+		"endLine": 468,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomGraph(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 467,
+		"endLine": 467,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 811,
+		"endLine": 826,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextGraph(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 825,
+		"endLine": 825,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 464,
+		"endLine": 479,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomGraph(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 478,
+		"endLine": 478,
+		"startColumn": 16,
+		"endColumn": 41,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextGraph(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextGraph(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 470,
+		"endLine": 483,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 482,
+		"endLine": 482,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 828,
+		"endLine": 842,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextGraph(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 841,
+		"endLine": 841,
+		"startColumn": 9,
+		"endColumn": 93,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 481,
+		"endLine": 495,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomGraph(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 494,
+		"endLine": 494,
+		"startColumn": 16,
+		"endColumn": 74,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextGraph(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextNumeric(count int) : String extracted from public randomNumeric(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 485,
+		"endLine": 498,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomNumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 497,
+		"endLine": 497,
+		"startColumn": 9,
+		"endColumn": 43,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 844,
+		"endLine": 857,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextNumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 856,
+		"endLine": 856,
+		"startColumn": 9,
+		"endColumn": 43,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 497,
+		"endLine": 510,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomNumeric(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 509,
+		"endLine": 509,
+		"startColumn": 16,
+		"endColumn": 43,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextNumeric(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextNumeric(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 500,
+		"endLine": 513,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 512,
+		"endLine": 512,
+		"startColumn": 9,
+		"endColumn": 91,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 859,
+		"endLine": 873,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextNumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 872,
+		"endLine": 872,
+		"startColumn": 9,
+		"endColumn": 95,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 512,
+		"endLine": 526,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomNumeric(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 525,
+		"endLine": 525,
+		"startColumn": 16,
+		"endColumn": 76,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextNumeric(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextPrint(count int) : String extracted from public randomPrint(count int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 515,
+		"endLine": 529,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomPrint(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 528,
+		"endLine": 528,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 875,
+		"endLine": 891,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextPrint(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 890,
+		"endLine": 890,
+		"startColumn": 9,
+		"endColumn": 53,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 528,
+		"endLine": 543,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomPrint(count int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 542,
+		"endLine": 542,
+		"startColumn": 16,
+		"endColumn": 41,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextPrint(count)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public nextPrint(minLengthInclusive int, maxLengthExclusive int) : String extracted from public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String in class org.apache.commons.lang3.RandomStringUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 531,
+		"endLine": 544,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 543,
+		"endLine": 543,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 893,
+		"endLine": 907,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public nextPrint(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 906,
+		"endLine": 906,
+		"startColumn": 9,
+		"endColumn": 93,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 545,
+		"endLine": 559,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public randomPrint(minLengthInclusive int, maxLengthExclusive int) : String"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomStringUtils.java",
+		"startLine": 558,
+		"endLine": 558,
+		"startColumn": 16,
+		"endColumn": 74,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().nextPrint(minLengthInclusive,maxLengthExclusive)"
+}]
+},
+{
+	"type": "Remove Class Annotation",
+	"description": "Remove Class Annotation @Deprecated in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 33,
+		"endLine": 33,
+		"startColumn": 0,
+		"endColumn": 12,
+		"codeElementType": "ANNOTATION",
+		"description": "removed annotation",
+		"codeElement": "@Deprecated"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 21,
+		"endLine": 227,
+		"startColumn": 0,
+		"endColumn": 2,
+		"codeElementType": "TYPE_DECLARATION",
+		"description": "original class declaration",
+		"codeElement": "org.apache.commons.lang3.RandomUtils"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 28,
+		"endLine": 427,
+		"startColumn": 0,
+		"endColumn": 2,
+		"codeElementType": "TYPE_DECLARATION",
+		"description": "class declaration with removed annotation",
+		"codeElement": "org.apache.commons.lang3.RandomUtils"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomBoolean() : boolean extracted from public nextBoolean() : boolean in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 36,
+		"endLine": 44,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextBoolean() : boolean"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 43,
+		"endLine": 43,
+		"startColumn": 9,
+		"endColumn": 57,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 261,
+		"endLine": 269,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomBoolean() : boolean"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 268,
+		"endLine": 268,
+		"startColumn": 9,
+		"endColumn": 39,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 91,
+		"endLine": 99,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextBoolean() : boolean"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 98,
+		"endLine": 98,
+		"startColumn": 16,
+		"endColumn": 40,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomBoolean()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public secure() : RandomUtils extracted from public nextBytes(count int) : byte[] in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 46,
+		"endLine": 59,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 58,
+		"endLine": 58,
+		"startColumn": 9,
+		"endColumn": 23,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 218,
+		"endLine": 231,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public secure() : RandomUtils"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 230,
+		"endLine": 230,
+		"startColumn": 9,
+		"endColumn": 23,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 101,
+		"endLine": 110,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 109,
+		"endLine": 109,
+		"startColumn": 16,
+		"endColumn": 24,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomBytes(count int) : byte[] extracted from public nextBytes(count int) : byte[] in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 46,
+		"endLine": 59,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 55,
+		"endLine": 55,
+		"startColumn": 9,
+		"endColumn": 66,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 56,
+		"endLine": 56,
+		"startColumn": 9,
+		"endColumn": 47,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 57,
+		"endLine": 57,
+		"startColumn": 9,
+		"endColumn": 54,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 271,
+		"endLine": 284,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomBytes(count int) : byte[]"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 280,
+		"endLine": 280,
+		"startColumn": 9,
+		"endColumn": 66,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 281,
+		"endLine": 281,
+		"startColumn": 9,
+		"endColumn": 47,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 282,
+		"endLine": 282,
+		"startColumn": 9,
+		"endColumn": 36,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 101,
+		"endLine": 110,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextBytes(count int) : byte[]"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 109,
+		"endLine": 109,
+		"startColumn": 16,
+		"endColumn": 43,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomBytes(count)"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 283,
+		"endLine": 283,
+		"startColumn": 9,
+		"endColumn": 23,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "added statement in extracted method declaration",
+		"codeElement": null
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomDouble() : double extracted from public nextDouble() : double in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 61,
+		"endLine": 70,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextDouble() : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 69,
+		"endLine": 69,
+		"startColumn": 9,
+		"endColumn": 48,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 286,
+		"endLine": 295,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomDouble() : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 294,
+		"endLine": 294,
+		"startColumn": 9,
+		"endColumn": 48,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 112,
+		"endLine": 121,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextDouble() : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 120,
+		"endLine": 120,
+		"startColumn": 16,
+		"endColumn": 39,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomDouble()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomDouble(startInclusive double, endExclusive double) : double extracted from public nextDouble(startInclusive double, endExclusive double) : double in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 72,
+		"endLine": 92,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextDouble(startInclusive double, endExclusive double) : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 85,
+		"endLine": 86,
+		"startColumn": 9,
+		"endColumn": 71,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 87,
+		"endLine": 87,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 89,
+		"endLine": 89,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 91,
+		"endLine": 91,
+		"startColumn": 9,
+		"endColumn": 107,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 88,
+		"endLine": 90,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 88,
+		"endLine": 90,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 297,
+		"endLine": 314,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomDouble(startInclusive double, endExclusive double) : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 308,
+		"endLine": 308,
+		"startColumn": 9,
+		"endColumn": 111,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 309,
+		"endLine": 309,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 311,
+		"endLine": 311,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 313,
+		"endLine": 313,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 310,
+		"endLine": 312,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 310,
+		"endLine": 312,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 123,
+		"endLine": 134,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextDouble(startInclusive double, endExclusive double) : double"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 133,
+		"endLine": 133,
+		"startColumn": 16,
+		"endColumn": 67,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomDouble(startInclusive,endExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomFloat() : float extracted from public nextFloat() : float in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 94,
+		"endLine": 103,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextFloat() : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 102,
+		"endLine": 102,
+		"startColumn": 9,
+		"endColumn": 46,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 316,
+		"endLine": 325,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomFloat() : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 324,
+		"endLine": 324,
+		"startColumn": 9,
+		"endColumn": 46,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 136,
+		"endLine": 145,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextFloat() : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 144,
+		"endLine": 144,
+		"startColumn": 16,
+		"endColumn": 38,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomFloat()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomFloat(startInclusive float, endExclusive float) : float extracted from public nextFloat(startInclusive float, endExclusive float) : float in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 105,
+		"endLine": 125,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextFloat(startInclusive float, endExclusive float) : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 118,
+		"endLine": 119,
+		"startColumn": 9,
+		"endColumn": 71,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 120,
+		"endLine": 120,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 122,
+		"endLine": 122,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 124,
+		"endLine": 124,
+		"startColumn": 9,
+		"endColumn": 106,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 121,
+		"endLine": 123,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 121,
+		"endLine": 123,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 327,
+		"endLine": 343,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomFloat(startInclusive float, endExclusive float) : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 337,
+		"endLine": 337,
+		"startColumn": 9,
+		"endColumn": 111,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 338,
+		"endLine": 338,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 340,
+		"endLine": 340,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 342,
+		"endLine": 342,
+		"startColumn": 9,
+		"endColumn": 88,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 339,
+		"endLine": 341,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 339,
+		"endLine": 341,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 147,
+		"endLine": 158,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextFloat(startInclusive float, endExclusive float) : float"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 157,
+		"endLine": 157,
+		"startColumn": 16,
+		"endColumn": 66,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomFloat(startInclusive,endExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomInt() : int extracted from public nextInt() : int in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 127,
+		"endLine": 136,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextInt() : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 135,
+		"endLine": 135,
+		"startColumn": 9,
+		"endColumn": 46,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 345,
+		"endLine": 354,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomInt() : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 353,
+		"endLine": 353,
+		"startColumn": 9,
+		"endColumn": 46,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 160,
+		"endLine": 169,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextInt() : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 168,
+		"endLine": 168,
+		"startColumn": 16,
+		"endColumn": 36,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomInt()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomInt(startInclusive int, endExclusive int) : int extracted from public nextInt(startInclusive int, endExclusive int) : int in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 138,
+		"endLine": 158,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextInt(startInclusive int, endExclusive int) : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 151,
+		"endLine": 152,
+		"startColumn": 9,
+		"endColumn": 71,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 153,
+		"endLine": 153,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 155,
+		"endLine": 155,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 157,
+		"endLine": 157,
+		"startColumn": 9,
+		"endColumn": 99,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 154,
+		"endLine": 156,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 154,
+		"endLine": 156,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 356,
+		"endLine": 373,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomInt(startInclusive int, endExclusive int) : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 367,
+		"endLine": 367,
+		"startColumn": 9,
+		"endColumn": 111,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 368,
+		"endLine": 368,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 370,
+		"endLine": 370,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 372,
+		"endLine": 372,
+		"startColumn": 9,
+		"endColumn": 81,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 369,
+		"endLine": 371,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 369,
+		"endLine": 371,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 171,
+		"endLine": 182,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextInt(startInclusive int, endExclusive int) : int"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 181,
+		"endLine": 181,
+		"startColumn": 16,
+		"endColumn": 64,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomInt(startInclusive,endExclusive)"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomLong() : long extracted from public nextLong() : long in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 160,
+		"endLine": 169,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextLong() : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 168,
+		"endLine": 168,
+		"startColumn": 9,
+		"endColumn": 41,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 375,
+		"endLine": 384,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomLong() : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 383,
+		"endLine": 383,
+		"startColumn": 9,
+		"endColumn": 41,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 184,
+		"endLine": 193,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextLong() : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 192,
+		"endLine": 192,
+		"startColumn": 16,
+		"endColumn": 37,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomLong()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public secure() : RandomUtils extracted from private nextLong(n long) : long in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 171,
+		"endLine": 188,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "private nextLong(n long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 187,
+		"endLine": 187,
+		"startColumn": 9,
+		"endColumn": 20,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 218,
+		"endLine": 231,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public secure() : RandomUtils"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 230,
+		"endLine": 230,
+		"startColumn": 9,
+		"endColumn": 23,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 195,
+		"endLine": 203,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "private nextLong(n long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 202,
+		"endLine": 202,
+		"startColumn": 16,
+		"endColumn": 24,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure()"
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method private randomLong(n long) : long extracted from private nextLong(n long) : long in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 171,
+		"endLine": 188,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "private nextLong(n long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 181,
+		"endLine": 181,
+		"startColumn": 9,
+		"endColumn": 19,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 182,
+		"endLine": 182,
+		"startColumn": 9,
+		"endColumn": 18,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 185,
+		"endLine": 185,
+		"startColumn": 13,
+		"endColumn": 29,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 184,
+		"endLine": 184,
+		"startColumn": 13,
+		"endColumn": 64,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 183,
+		"endLine": 186,
+		"startColumn": 9,
+		"endColumn": 42,
+		"codeElementType": "DO_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 183,
+		"endLine": 186,
+		"startColumn": 12,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 386,
+		"endLine": 401,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "private randomLong(n long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 394,
+		"endLine": 394,
+		"startColumn": 9,
+		"endColumn": 19,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 395,
+		"endLine": 395,
+		"startColumn": 9,
+		"endColumn": 18,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 398,
+		"endLine": 398,
+		"startColumn": 13,
+		"endColumn": 28,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 397,
+		"endLine": 397,
+		"startColumn": 13,
+		"endColumn": 46,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 396,
+		"endLine": 399,
+		"startColumn": 9,
+		"endColumn": 42,
+		"codeElementType": "DO_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 396,
+		"endLine": 399,
+		"startColumn": 12,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 195,
+		"endLine": 203,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "private nextLong(n long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 202,
+		"endLine": 202,
+		"startColumn": 16,
+		"endColumn": 38,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomLong(n)"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 400,
+		"endLine": 400,
+		"startColumn": 9,
+		"endColumn": 20,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "added statement in extracted method declaration",
+		"codeElement": null
+}]
+},
+{
+	"type": "Extract Method",
+	"description": "Extract Method public randomLong(startInclusive long, endExclusive long) : long extracted from public nextLong(startInclusive long, endExclusive long) : long in class org.apache.commons.lang3.RandomUtils",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 190,
+		"endLine": 210,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public nextLong(startInclusive long, endExclusive long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 203,
+		"endLine": 204,
+		"startColumn": 9,
+		"endColumn": 71,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 205,
+		"endLine": 205,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 207,
+		"endLine": 207,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 209,
+		"endLine": 209,
+		"startColumn": 9,
+		"endColumn": 73,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 206,
+		"endLine": 208,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 206,
+		"endLine": 208,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 403,
+		"endLine": 420,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "public randomLong(startInclusive long, endExclusive long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 414,
+		"endLine": 414,
+		"startColumn": 9,
+		"endColumn": 111,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 415,
+		"endLine": 415,
+		"startColumn": 9,
+		"endColumn": 89,
+		"codeElementType": "EXPRESSION_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 417,
+		"endLine": 417,
+		"startColumn": 13,
+		"endColumn": 35,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 419,
+		"endLine": 419,
+		"startColumn": 9,
+		"endColumn": 73,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 416,
+		"endLine": 418,
+		"startColumn": 9,
+		"endColumn": 10,
+		"codeElementType": "IF_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 416,
+		"endLine": 418,
+		"startColumn": 45,
+		"endColumn": 10,
+		"codeElementType": "BLOCK",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 205,
+		"endLine": 216,
+		"startColumn": 5,
+		"endColumn": 6,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public nextLong(startInclusive long, endExclusive long) : long"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/RandomUtils.java",
+		"startLine": 215,
+		"endLine": 215,
+		"startColumn": 16,
+		"endColumn": 65,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "secure().randomLong(startInclusive,endExclusive)"
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "7e459d08b585b69698d5ae8ff00ca0d9c0761c93",
+	"url": "https://github.com/apache/commons-lang/commit/7e459d08b585b69698d5ae8ff00ca0d9c0761c93",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "fc875c0957796905012d0008240257920b3e628f",
+	"url": "https://github.com/apache/commons-lang/commit/fc875c0957796905012d0008240257920b3e628f",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3bcf91d2cdf4b55a6877f4c92f5b0d3a043d5042",
+	"url": "https://github.com/apache/commons-lang/commit/3bcf91d2cdf4b55a6877f4c92f5b0d3a043d5042",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "7b7de5ffe162aad0dcb1cf529218dea86f803408",
+	"url": "https://github.com/apache/commons-lang/commit/7b7de5ffe162aad0dcb1cf529218dea86f803408",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "5a249d8da9fa7821835818a529ca8cec6801b271",
+	"url": "https://github.com/apache/commons-lang/commit/5a249d8da9fa7821835818a529ca8cec6801b271",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "126b33613999b0e6b2e931a4fdfbc1221ed530e0",
+	"url": "https://github.com/apache/commons-lang/commit/126b33613999b0e6b2e931a4fdfbc1221ed530e0",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3334009c309f0b1f2ecf86af4a0b7a03f26a860b",
+	"url": "https://github.com/apache/commons-lang/commit/3334009c309f0b1f2ecf86af4a0b7a03f26a860b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "c1955a208678c3c34ca9fd5578bb951870def5cc",
+	"url": "https://github.com/apache/commons-lang/commit/c1955a208678c3c34ca9fd5578bb951870def5cc",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "3a854b01f61c8b21e2f2153a218360f3311fea99",
+	"url": "https://github.com/apache/commons-lang/commit/3a854b01f61c8b21e2f2153a218360f3311fea99",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "fa01994df1ca311a2840703207fccea7ebd17d6b",
+	"url": "https://github.com/apache/commons-lang/commit/fa01994df1ca311a2840703207fccea7ebd17d6b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "9345437e0f6bdc7232b8fa9eea46b705693dd447",
+	"url": "https://github.com/apache/commons-lang/commit/9345437e0f6bdc7232b8fa9eea46b705693dd447",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "16bce45fec8861dd040e3d0231a71acabd6b5160",
+	"url": "https://github.com/apache/commons-lang/commit/16bce45fec8861dd040e3d0231a71acabd6b5160",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "20d7ec644d3b5863db18efd9c8cdc324724931f5",
+	"url": "https://github.com/apache/commons-lang/commit/20d7ec644d3b5863db18efd9c8cdc324724931f5",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "b224a8195fadbb131be6bc6e8abe1b2b3a6a024c",
+	"url": "https://github.com/apache/commons-lang/commit/b224a8195fadbb131be6bc6e8abe1b2b3a6a024c",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "22f808a6242ef4e8f4b404da3b24e06c97e7a682",
+	"url": "https://github.com/apache/commons-lang/commit/22f808a6242ef4e8f4b404da3b24e06c97e7a682",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "0804aa19785387b5c6acc97e6eaa16ee97bf2b29",
+	"url": "https://github.com/apache/commons-lang/commit/0804aa19785387b5c6acc97e6eaa16ee97bf2b29",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "6bd90026cab839a1a31fc93508e2d70d62be4048",
+	"url": "https://github.com/apache/commons-lang/commit/6bd90026cab839a1a31fc93508e2d70d62be4048",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "4bc3fb504e166aadd14db0dffd25eb631e78e79d",
+	"url": "https://github.com/apache/commons-lang/commit/4bc3fb504e166aadd14db0dffd25eb631e78e79d",
+	"refactorings": [{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter pElementType : Class<T> to elementType : Class<T> in method public toArray(elementType Class<T>) : Collector<T,?,T[]> from class org.apache.commons.lang3.stream.Streams",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/stream/Streams.java",
+		"startLine": 841,
+		"endLine": 841,
+		"startColumn": 52,
+		"endColumn": 79,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "pElementType : Class<T>"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/stream/Streams.java",
+		"startLine": 842,
+		"endLine": 842,
+		"startColumn": 9,
+		"endColumn": 51,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/org/apache/commons/lang3/stream/Streams.java",
+		"startLine": 841,
+		"endLine": 841,
+		"startColumn": 52,
+		"endColumn": 78,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "elementType : Class<T>"
+}, {
+		"filePath": "src/main/java/org/apache/commons/lang3/stream/Streams.java",
+		"startLine": 842,
+		"endLine": 842,
+		"startColumn": 9,
+		"endColumn": 50,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+}
+]
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "066b9d3047a7429b0e1888f1931f72327641809b",
+	"url": "https://github.com/apache/commons-lang/commit/066b9d3047a7429b0e1888f1931f72327641809b",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "bd051edb1ef9680806fec6b379ea54423cdbbfb5",
+	"url": "https://github.com/apache/commons-lang/commit/bd051edb1ef9680806fec6b379ea54423cdbbfb5",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "6fa810e0460be7422b7048909370f5e0a008e879",
+	"url": "https://github.com/apache/commons-lang/commit/6fa810e0460be7422b7048909370f5e0a008e879",
+	"refactorings": []
+},
+{
+	"repository": "https://github.com/apache/commons-lang.git",
+	"sha1": "6a2a10d88885343cfe37c1d9fa42ac5edda7cab5",
+	"url": "https://github.com/apache/commons-lang/commit/6a2a10d88885343cfe37c1d9fa42ac5edda7cab5",
+	"refactorings": []
+}]
+}
